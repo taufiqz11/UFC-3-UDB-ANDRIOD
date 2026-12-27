@@ -1,0 +1,15 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.dreambattle.v50app" android:versionCode="155" android:versionName="5.1.4-final">
+ <uses-sdk android:minSdkVersion="34" android:targetSdkVersion="34"/>
+ <uses-permission android:name="android.permission.INTERNET"/>
+ <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE"/>
+ <uses-feature android:name="android.hardware.touchscreen" android:required="false"/>
+ <uses-feature android:name="android.hardware.gamepad" android:required="false"/>
+ <application android:enableOnBackInvokedCallback="false" android:label="UFC Undisputed 3" android:icon="@drawable/udb_icon" android:roundIcon="@drawable/udb_icon" android:allowBackup="false" android:appCategory="game" android:extractNativeLibs="true" android:hasCode="true" android:theme="@android:style/Theme.NoTitleBar.Fullscreen">
+  <activity android:name="dev.rexglue.app.SetupActivity" android:exported="true" android:screenOrientation="sensorLandscape" android:configChanges="layoutDirection|locale|orientation|uiMode|screenLayout|screenSize|smallestScreenSize|keyboard|keyboardHidden|navigation">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity>
+  <activity android:name="dev.rexglue.app.ReXActivity" android:exported="true" android:launchMode="singleInstance" android:screenOrientation="sensorLandscape" android:configChanges="layoutDirection|locale|orientation|uiMode|screenLayout|screenSize|smallestScreenSize|keyboard|keyboardHidden|navigation">
+   <meta-data android:name="dev.rexglue.libraries" android:value="libufc3.so,libSDL3.so,librexruntime.so"/>
+  </activity>
+ </application>
+</manifest>
